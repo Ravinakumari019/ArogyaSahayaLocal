@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors (from Color.kt) -->
+    <color name="purple_80">#D0BCFF</color>
+    <color name="purple_grey_80">#CCC2DC</color>
+    <color name="pink_80">#EFB8C8</color>
+    <color name="purple_40">#6650a4</color>
+    <color name="purple_grey_40">#625b71</color>
+    <color name="pink_40">#7D5260</color>
+
+    <!-- Legacy Brand Colors -->
+    <color name="brand_blue">#1A5C9A</color>
+    <color name="brand_blue_dark">#0D3D6B</color>
+    <color name="brand_blue_light">#EAF3FB</color>
+
+    <!-- Accent Green -->
+    <color name="accent_green">#1F7A4D</color>
+    <color name="accent_green_light">#E8F5EE</color>
+
+    <!-- Health Status Colors -->
+    <color name="status_normal">#2E7D32</color>
+    <color name="status_warning">#F57F17</color>
+    <color name="status_danger">#C62828</color>
+    <color name="status_normal_bg">#E8F5E9</color>
+    <color name="status_warning_bg">#FFF8E1</color>
+    <color name="status_danger_bg">#FFEBEE</color>
+
+    <!-- Neutrals -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#FDF2F5</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="border">#E5E7EB</color>
+    <color name="light_pink_bg">#FDF2F5</color>
+
+    <!-- SOS Red -->
+    <color name="sos_red">#D32F2F</color>
+    <color name="sos_red_dark">#B71C1C</color>
+</resources>

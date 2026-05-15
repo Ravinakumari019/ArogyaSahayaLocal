@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Main deep purple background -->
+    <path
+        android:pathData="M0,0H108V108H0Z"
+        android:fillColor="#4A148C" />
+
+    <!-- Large soft radial circle -->
+    <path
+        android:pathData="M54,54m-46,0a46,46 0,1 1,92 0a46,46 0,1 1,-92 0"
+        android:fillColor="#6A1B9A"
+        android:fillAlpha="0.45" />
+
+    <!-- Inner highlight circle -->
+    <path
+        android:pathData="M54,54m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"
+        android:fillColor="#BA68C8"
+        android:fillAlpha="0.18" />
+
+    <!-- Top-left glossy light -->
+    <path
+        android:pathData="M0,0 L78,0 Q42,28 0,78 Z"
+        android:fillColor="#E1BEE7"
+        android:fillAlpha="0.22" />
+
+    <!-- Bottom-right shadow -->
+    <path
+        android:pathData="M108,108 L30,108 Q80,78 108,30 Z"
+        android:fillColor="#311B92"
+        android:fillAlpha="0.35" />
+
+    <!-- Decorative diagonal accent -->
+    <path
+        android:pathData="M15,85 L85,15"
+        android:strokeColor="#F3E5F5"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.15" />
+
+    <!-- Small floating glow dots -->
+    <path
+        android:pathData="M25,25m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
+        android:fillColor="#F3E5F5"
+        android:fillAlpha="0.6" />
+
+    <path
+        android:pathData="M82,32m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0"
+        android:fillColor="#F3E5F5"
+        android:fillAlpha="0.45" />
+
+    <path
+        android:pathData="M74,78m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"
+        android:fillColor="#F3E5F5"
+        android:fillAlpha="0.35" />
+
+</vector>

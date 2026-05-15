@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">आरोग्य-सहाय</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_medication">दवाई</string>
+    <string name="nav_vitals">स्वास्थ्य</string>
+    <string name="nav_calendar">कैलेंडर</string>
+
+    <!-- Home -->
+    <string name="good_morning">सुप्रभात 🌅</string>
+    <string name="todays_medicines">आज की दवाइयाँ</string>
+    <string name="vitals_summary">स्वास्थ्य जानकारी</string>
+    <string name="sos_emergency">आपातकालीन सहायता</string>
+    <string name="tap_sos">आपातकाल में दबाएं</string>
+
+    <!-- Medication -->
+    <string name="add_medication">दवाई जोड़ें</string>
+    <string name="medicine_name">दवाई का नाम</string>
+    <string name="dosage">खुराक</string>
+    <string name="meal_instruction">कब लेना है</string>
+    <string name="reminder_time">याद दिलाने का समय</string>
+    <string name="taken">ले लिया ✓</string>
+    <string name="skipped">छोड़ दिया ✗</string>
+    <string name="upcoming">आने वाला</string>
+
+    <!-- Vitals -->
+    <string name="log_vitals">आज का स्वास्थ्य दर्ज करें</string>
+    <string name="systolic_bp">सिस्टोलिक रक्तचाप</string>
+    <string name="diastolic_bp">डायस्टोलिक रक्तचाप</string>
+    <string name="heart_rate">हृदय गति</string>
+    <string name="blood_glucose">रक्त शर्करा</string>
+    <string name="save">सहेजें</string>
+    <string name="cancel">रद्द करें</string>
+
+    <!-- Profile -->
+    <string name="patient_profile">मरीज़ की जानकारी</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="age">उम्र</string>
+    <string name="setup_profile">जानकारी भरें</string>
+</resources>
